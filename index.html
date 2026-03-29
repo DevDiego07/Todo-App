@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">   
+        <header>
+            <h1>📝 Mi Lista de Tareas</h1>
+            <p class="subtitle">Organiza tu día de manera eficiente</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="¿Qué necesitas hacer hoy?"
+                    autocomplete="off"
+                    aria-label="Nueva tarea"
+                >
+                <button id="addTaskBtn" class="btn-add" aria-label="Agregar tarea">
+                    <span class="btn-icon">+</span>
+                    <span class="btn-text">Agregar</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">
+                Todas <span class="count" id="countAll">0</span>
+            </button>
+            <button class="filter-btn" data-filter="pending">
+                Pendientes <span class="count" id="countPending">0</span>
+            </button>
+            <button class="filter-btn" data-filter="completed">
+                Completadas <span class="count" id="countCompleted">0</span>
+            </button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-icon">📋</div>
+            <p>No hay tareas aún</p>
+            <p class="empty-subtitle">¡Agrega tu primera tarea para comenzar!</p>
+        </div>
+
+        <div class="footer">
+            <button id="clearCompleted" class="btn-clear">
+                Limpiar completadas
+            </button>
+        </div>
+    </div>
+
+    <div class="developer-credit">
+    <small>Desarrollado por DevDiego07</small>
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>
